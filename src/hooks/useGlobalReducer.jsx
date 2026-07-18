@@ -10,6 +10,9 @@ const StoreContext = createContext()
 // broadcast the information throught all the app pages and components.
 export function StoreProvider({ children }) {
     // Initialize reducer with the initial state.
+    // const [variable, funcion que modifica a la variable] = useState(valor inicial de la variable)
+    //const [variables, ejecutor de una accion] = 
+    // useReducer(la logica para que segun la accion modificar a mis variables, valor inicial de las variables)
     const [store, dispatch] = useReducer(storeReducer, initialStore())
     // Provide the store and dispatch method to all child components.
     return <StoreContext.Provider value={{ store, dispatch }}>

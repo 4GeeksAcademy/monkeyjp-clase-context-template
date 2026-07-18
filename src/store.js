@@ -12,10 +12,13 @@ export const initialStore=()=>{
         title: "Do my homework",
         background: null,
       }
-    ]
+    ],
+    personajes: [],
+    contacts: [],
+    user: null
   }
 }
-
+//dispatch({type: "", payload: ""})
 export default function storeReducer(store, action = {}) {
   switch(action.type){
     case 'add_task':
@@ -26,6 +29,11 @@ export default function storeReducer(store, action = {}) {
         ...store,
         todos: store.todos.map((todo) => (todo.id === id ? { ...todo, background: color } : todo))
       };
+    case 'cargar-personajes':
+      return {
+        ...store,
+        personajes: action.payload
+      }
     default:
       throw Error('Unknown action.');
   }    

@@ -1,4 +1,11 @@
-export const Footer = () => (
+import useGlobalReducer from "../hooks/useGlobalReducer";
+
+export const Footer = () => {
+	const {store, dispatch} = useGlobalReducer()
+	
+	return(
+
+
 	<footer className="footer mt-auto py-3 text-center">
 		<p>
 			Check the <a target="_blank" href="https://4geeks.com/docs/start/start-react-advanced">template documentation</a> <i className="fa-solid fa-file"></i> for help.
@@ -8,4 +15,4 @@ export const Footer = () => (
 			<a href="http://www.4geeksacademy.com">4Geeks Academy</a>
 		</p>
 	</footer>
-);
+)};
